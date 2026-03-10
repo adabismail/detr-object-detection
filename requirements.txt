@@ -1,0 +1,18 @@
+# --- Hardware Acceleration (AMD Windows) ---
+torch-directml
+torchvision
+torch
+
+# --- DETR Core Math & Matching ---
+scipy
+numpy
+pandas
+
+# --- Image Processing ---
+pillow
+opencv-python
+
+# --- Training Utilities ---
+tqdm
+matplotlib
+pyyaml
